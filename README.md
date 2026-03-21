@@ -111,5 +111,5 @@ This project is for academic purposes only and is not affiliated with any real
 financial institution or organization. All scenarios, analyses, and recommendations
 are theoretical applications created for educational use.
 
-[&copy; 2025 Ahndre Walters]() · Created as part of the Cyber Nation x Protexxa Cybersecurity Bootcamp
-(Cohort 1 - Grenada) · Assignment 5: The Playbook · Phishing Incident Response
+<strong>[&copy; 2025 Ahndre Walters](https://github.com/AhndreWalters/Incident-Response-Phishing-Playbook/blob/main/LICENSE) · Created as part of the Cyber Nation x Protexxa Cybersecurity Bootcamp
+(Cohort 1 - Grenada) · The Playbook · Phishing Incident Response</strong>
